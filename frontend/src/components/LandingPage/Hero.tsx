@@ -31,7 +31,7 @@ const Hero = () => {
     {
       title: "Essay Evaluation AI Agent",
       description:
-        "Advanced AI agent that evaluates essays using ENEM criteria with detailed competency feedback",
+        "Advanced AI agent that evaluates essays using EXAM criteria with detailed competency feedback",
       icon: <FileText className="h-8 w-8 text-white" />,
       color: "from-violet-600 to-purple-600",
     },
@@ -66,7 +66,7 @@ const Hero = () => {
   ];
 
   const democratizationPoints = [
-    "Breaking barriers to quality education access in Brazil",
+    "Breaking barriers to quality education access in India",
     "AI-powered learning available 24/7 for all students",
     "Personalized education regardless of socioeconomic background",
     "Democratizing university entrance preparation with technology",
@@ -92,7 +92,7 @@ const Hero = () => {
 
           <div>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-regular tracking-tighter select-none mt-4">
-              Democratizing Education in Brazil with
+              Democratizing Education in India with
             </h1>
             <br />
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-regular tracking-tighter select-none -mt-5">
@@ -109,22 +109,17 @@ const Hero = () => {
 
           <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 max-w-4xl mx-auto">
             <h3 className="text-xl md:text-2xl font-semibold mb-3 text-white">
-              What is ENEM?
+              
             </h3>
             <p className="text-sm md:text-base text-white/80 leading-relaxed">
-              The <strong>National High School Exam (ENEM)</strong> is Brazil's
-              most important university entrance exam, taken by over 5 million
-              students annually. It determines access to higher education and
-              government funding. However, quality preparation is often
-              expensive and inaccessible to many students, creating educational
-              inequality.
+              
             </p>
           </div>
 
           <p className="text-lg md:text-xl lg:text-2xl text-white/80 max-w-3xl font-light tracking-tight mx-auto leading-relaxed">
             Our AI-powered platform uses Google's ADK to create intelligent
-            agents that provide personalized, high-quality ENEM preparation
-            accessible to every Brazilian student.
+            agents that provide personalized, high-quality EXAM preparation
+            accessible to every Indian student.
           </p>
 
           {/* Democratization benefits */}
@@ -169,7 +164,7 @@ const Hero = () => {
         >
           <div className="text-center">
             <div className="text-3xl font-bold text-white mb-1">5M+</div>
-            <div className="text-white/60 text-sm">ENEM Students Annually</div>
+            <div className="text-white/60 text-sm">Students Annually</div>
           </div>
           <div className="text-center">
             <div className="text-3xl font-bold text-white mb-1">8</div>

@@ -15,3 +15,4 @@ class ContentOutput(BaseModel):
     topics_summary: List[str] = Field(..., description="Summary with the main points of the content")
     flashcards: List[Flashcard] = Field(..., description="List of flashcards with question and answer")
     video_suggestions: List[VideoSuggestion] = Field(..., description="List of suggested YouTube videos with metadata")
+

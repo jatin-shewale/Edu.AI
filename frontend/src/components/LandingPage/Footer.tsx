@@ -20,13 +20,13 @@ const Footer = () => {
         {/* Top section with branding and CTA */}
         <div className="text-center mb-12 max-w-4xl mx-auto">
           <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Democratizing ENEM Education with{" "}
+            Democratizing Education with{" "}
             <span className="gradient-text">AI Agents</span>
           </h3>
           <p className="text-white/70 text-lg mb-6 leading-relaxed">
             Built with Google's Agent Development Kit to break educational
-            barriers and provide every Brazilian student with access to quality
-            ENEM preparation.
+            barriers and provide every student with access to quality
+            EXAM preparation.
           </p>
           <Link href="/dashboard">
             <Button className="button-primary px-8 py-4 text-lg flex items-center gap-3 mx-auto group">
@@ -41,9 +41,9 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-2xl font-bold gradient-text">Edu.AI</h3>
             <p className="text-white/70 text-sm leading-relaxed">
-              Transforming ENEM preparation through intelligent AI agents
+              Transforming EXAM preparation through intelligent AI agents
               powered by Google's ADK. Making quality education accessible to
-              all Brazilian students.
+              all students.
             </p>
             <div className="text-xs text-white/50">
               🚀 Built for Google Cloud Hackathon
@@ -97,7 +97,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li className="text-white/70 text-sm flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-blue-400"></div>
-                5M+ ENEM Students Annually
+                5M+ Students Annually
               </li>
               <li className="text-white/70 text-sm flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-purple-400"></div>8
@@ -138,7 +138,7 @@ const Footer = () => {
                 Our Mission
               </h4>
               <p className="text-white/70 text-sm leading-relaxed">
-                In Brazil, quality ENEM preparation often costs thousands of
+                In India, quality EXAM preparation often costs thousands of
                 reais, creating educational inequality. Our AI agents
                 democratize access to personalized, high-quality education for
                 every student, regardless of their economic background or

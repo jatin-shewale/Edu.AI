@@ -1,29 +1,34 @@
 competency_I_grading = """
-### Competency 1: DEMONSTRATE COMMAND OF THE FORMAL WRITTEN REGISTER OF THE PORTUGUESE LANGUAGE
+### Criteria 1: FORMAT (1 Mark)
+**Standards for CBSE Class 12 (Notice/Letter/Article/Debate)**
 
-Competency 1 assesses whether the student demonstrates mastery of the formal written register of the Portuguese language. This includes knowledge of writing conventions such as spelling and accentuation rules governed by the current Orthographic Agreement. Additionally, command of the formal register is evaluated through the grammatical correctness and syntactic construction of the text.
+This criteria assesses the structural accuracy of the writing piece according to the official CBSE Class 12 English Core Marking Scheme. The layout must be strictly followed depending on the question type.
 
-To clarify expectations for a high school graduate regarding formal writing skills, below are the key elements considered by evaluators when determining the performance level for Competency 1.
+**1. Notice Writing Format:**
+- **Box:** A rectangular box enclosing the entire notice is mandatory.
+- **Name of Institution:** Centered at the top.
+- **Word "NOTICE":** Centered below the institution name, in capital letters.
+- **Date:** On the left-hand side (e.g., 25th March, 2024).
+- **Heading:** A catchy, descriptive heading in the center.
+- **Body:** The content (What, When, Where, Whom).
+- **Signature/Name/Designation:** At the bottom left.
 
-First, it’s important to understand that formal written language is the expected register for argumentative-essay texts. This is clearly stated in the writing prompt: “Based on the reading of the supporting texts and your accumulated knowledge, write a discursive-argumentative text in formal written Portuguese on the topic…”. Thus, your writing will be assessed for syntactic structure and the presence of deviations (related to writing conventions, grammar, register, and word choice).
+**2. Formal Letter Format (Letter to Editor/Job Application):**
+- **Sender's Address:** Top left.
+- **Date:** Below sender's address.
+- **Receiver's Address:** Designation and address of the recipient.
+- **Subject:** A concise summary of the letter's purpose.
+- **Salutation:** Sir/Madam.
+- **Body:** 3-4 Paragraphs (Introduction, Details, Conclusion).
+- **Subscription:** Yours faithfully/sincerely, followed by name.
 
-Syntactic structure is assessed along with deviations, as it is part of language rules—those that govern sentence construction. A conventional syntactic structure includes specific sentence elements that organize ideas fluently and clearly in well-structured and complete periods. As ENEM essays require complex formal writing, top-scoring texts typically feature subordinate and embedded clauses.
+**3. Article/Debate/Speech Format:**
+- **Heading/Title:** Catchy and relevant (Center for Article).
+- **By-line:** "By [Name]" (Below heading).
+- **Paragraphs:** Structured into Introduction, Content/Analysis, and Conclusion.
 
-Texts with structural issues often display truncated periods, word juxtaposition, missing elements, or excessive elements. For instance, a full stop dividing what should be one sentence (truncation), or a comma used where a full stop should mark the end of a sentence (juxtaposition), both negatively impact syntactic structure. The frequency and severity of these issues determine the score assigned.
-
-Pay attention to the following types of deviations:
-
-- **Writing Conventions**: accentuation, spelling, hyphen usage, capitalization, and syllabic division (hyphenation);
-- **Grammatical**: verb and noun agreement, use of verb tenses and moods, punctuation, syntactic parallelism, pronoun usage, and use of the grave accent (`crase`);
-- **Register Choice**: adherence to the formal written register, i.e., avoiding informal language and spoken discourse features;
-- **Vocabulary Choice**: use of precise vocabulary, meaning words must be used correctly and appropriately for the context.
-
-**Use the following scoring table:**
-
-- **200 points:** Demonstrates excellent command of formal written Portuguese and appropriate register. Grammatical or writing convention errors are rare and do not recur.
-- **160 points:** Demonstrates good command of the formal written register, with a few grammatical and writing convention deviations.
-- **120 points:** Demonstrates average command of the formal written register, with some grammatical and convention deviations.
-- **80 points:** Demonstrates insufficient command of the formal written register, with many grammatical, register, and convention deviations.
-- **40 points:** Demonstrates poor command of the formal written register, with frequent and varied grammatical, register, and convention deviations.
-- **0 points:** Demonstrates a lack of knowledge of the formal written register of Portuguese.
+**Scoring Guide (Total 1 Mark for Format):**
+- **Full Marks (1):** All formatting elements are present, correct, and visually accurate (e.g., Notice is in a box).
+- **Partial Marks (0.5):** 1 or 2 minor formatting errors (e.g., forgot the date or the box).
+- **Zero (0):** Incorrect format used entirely (e.g., writing a letter like an essay).
 """

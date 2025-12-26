@@ -14,3 +14,4 @@ class EssayEvaluationResult(BaseModel):
     comp5_feedback: str = Field(..., description="Feedback for Competency 5")
     total_score: int = Field(..., ge=0, le=1000, description="Total score for the essay (sum of all competencies)")
     overall_feedback: str = Field(..., description="General feedback summarizing the essay's performance")
+

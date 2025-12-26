@@ -1,32 +1,55 @@
 import os
 import uvicorn
-from fastapi import FastAPI, HTTPException
+import logging
+from typing import List, Optional, Dict, Any
+from fastapi import FastAPI, HTTPException, Body
+from fastapi.responses import StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
 from dotenv import load_dotenv
 from uuid import uuid4
-from google.adk.cli.fast_api import get_fast_api_app
+
+# Google ADK Imports
 from google.adk.sessions import DatabaseSessionService
 from google.adk.runners import Runner
-from agents.orchestrator_agent.agent import root_agent
 from google.genai import types
 
-load_dotenv()
+# Import your Orchestrator
+from agents.orchestrator_agent.agent import root_agent
 
-# === CONFIG ===
-APP_NAME = "orchestrator_agent"
-AGENT_DIR = os.path.join(os.path.dirname(__file__), "agents/")
+# === SETUP ===
+load_dotenv()
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger("EduAI_Server")
+
+# Configuration
+APP_NAME = "edu_ai_platform"
 SESSION_DB_URL = "sqlite+aiosqlite:///./sessions.db"
 
-# === SERVICES ===
+# Services
 session_service = DatabaseSessionService(db_url=SESSION_DB_URL)
-runner = Runner(agent=root_agent, 
-                app_name=APP_NAME, 
-                session_service=session_service)
+runner = Runner(
+    agent=root_agent, 
+    app_name=APP_NAME, 
+    session_service=session_service
+)
 
-# === FASTAPI ===
-app = FastAPI()
+# === DATA MODELS (Pydantic) ===
+class MessagePart(BaseModel):
+    text: str
 
-# === SETUP CORS ===
+class Message(BaseModel):
+    role: str = "user"
+    parts: List[MessagePart]
+
+class RunRequest(BaseModel):
+    user_id: str
+    session_id: str
+    new_message: Message
+
+# === FASTAPI APP ===
+app = FastAPI(title="EduAI Backend", version="1.0.0")
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -36,67 +59,92 @@ app.add_middleware(
 )
 
 # === ROUTES ===
-@app.post("/run")
-async def run_agent(payload: dict):
-    user_id = payload["user_id"]
-    session_id = payload["session_id"]
-    message = payload["new_message"]
-    print("Payload: ", payload)
 
-    content = types.Content(
-        role=message["role"],
-        parts=[types.Part(**part) for part in message["parts"]]
-    )
+@app.get("/health")
+async def health_check():
+    return {"status": "ok", "agent": root_agent.name}
 
-    response = None
-    async for event in runner.run_async(
-        user_id=user_id,
-        session_id=session_id,
-        new_message=content
-    ):
-        if event.is_final_response() and event.content and event.content.parts:
-            response = event.content.parts[0].text
-
-    print(f"Response: {response}")
-    return {
-        "response": response
-    }
-
-@app.post("/initiate-session/{user_id}")
-async def create_session(user_id: str):
-    print(f"Creating session for user {user_id}")
+@app.post("/sessions")
+async def create_session(user_id: str = Body(..., embed=True)):
+    """Creates a new persistent session for a user."""
     session_id = str(uuid4())
-    stateful_session = await session_service.create_session(
+    logger.info(f"Creating session {session_id} for user {user_id}")
+    
+    session = await session_service.create_session(
         app_name=APP_NAME,
         user_id=user_id,
         session_id=session_id,
-        state={"user_name": user_id}
+        state={"user_name": user_id, "essay_history": []} # Initialize empty history
     )
-    print(f"Session created: {stateful_session}")
+    
     return {
-        "id": stateful_session.id,
-        "user_id": stateful_session.user_id,
-        "state": stateful_session.state,
+        "session_id": session.session_id,
+        "user_id": session.user_id,
+        "state": session.state
     }
-    
-@app.get("/apps/{app_name}/users/{user_id}/sessions/{session_id}/state")
-async def get_user_state(app_name: str, user_id: str, session_id: str):
-    try:
-        state = await session_service.get_session(app_name=app_name, user_id=user_id, session_id=session_id)
-        return state
-    except Exception as e:
-        raise HTTPException(status_code=404, detail=f"User state not found: {str(e)}")
-    
 
-@app.get("/hello", include_in_schema=True)
-async def root():
-  return {"Hello": "World"}
+@app.post("/run")
+async def run_agent(payload: RunRequest):
+    """
+    Standard Non-Streaming Endpoint.
+    Waits for the full agent thought process to complete before returning JSON.
+    """
+    logger.info(f"Received message from {payload.user_id} in session {payload.session_id}")
 
-if __name__ == "__main__":
-    print("Starting FastAPI server...")
-    uvicorn.run(
-        app, 
-        host="0.0.0.0", 
-        port=8080, 
-        reload=False
+    # Convert Pydantic model to Google GenAI types
+    content = types.Content(
+        role=payload.new_message.role,
+        parts=[types.Part(text=p.text) for p in payload.new_message.parts]
     )
+
+    final_text = ""
+    
+    try:
+        async for event in runner.run_async(
+            user_id=payload.user_id,
+            session_id=payload.session_id,
+            new_message=content
+        ):
+            # Capture the final text response
+            if event.is_final_response() and event.content and event.content.parts:
+                final_text = event.content.parts[0].text
+                
+    except Exception as e:
+        logger.error(f"Agent Execution Failed: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+    return {"response": final_text}
+
+@app.post("/stream")
+async def stream_agent(payload: RunRequest):
+    """
+    Real-time Streaming Endpoint.
+    Sends Server-Sent Events (SSE) as the agent thinks and types.
+    """
+    content = types.Content(
+        role=payload.new_message.role,
+        parts=[types.Part(text=p.text) for p in payload.new_message.parts]
+    )
+
+    async def event_generator():
+        try:
+            async for event in runner.run_async(
+                user_id=payload.user_id,
+                session_id=payload.session_id,
+                new_message=content
+            ):
+                # If the agent is sending a partial text chunk (typing)
+                if event.content and event.content.parts:
+                    text_chunk = event.content.parts[0].text
+                    if text_chunk:
+                        yield f"{text_chunk}\n\n" # Standard SSE format
+                        
+        except Exception as e:
+            logger.error(f"Stream Error: {e}")
+            yield f"Error: {str(e)}\n\n"
+
+    return StreamingResponse(event_generator(), media_type="text/event-stream")
+
+# === ENTRY POINT ===
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8080)

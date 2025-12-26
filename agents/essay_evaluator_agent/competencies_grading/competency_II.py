@@ -1,57 +1,49 @@
 competency_II_grading = """
-### Competency 2: UNDERSTAND THE ESSAY PROMPT AND APPLY KNOWLEDGE FROM VARIOUS FIELDS TO DEVELOP THE TOPIC WITHIN THE STRUCTURAL LIMITS OF A DISCURSIVE-ARGUMENTATIVE ESSAY
+### Criteria 2: CONTENT (2-4 Marks)
+**Relevance, Value Points & Ideas**
 
-The second aspect evaluated in your essay is your understanding of the prompt, which requires you to write a discursive-argumentative text — that is, a piece in which you defend a point of view through reasoning and argumentation.
+This criteria evaluates the substance of the writing. It assesses whether the student has answered "What is being asked?" by including specific **Value Points** required for the specific type of question (Notice, Letter, or Article).
 
-It is more than a simple exposition of ideas; therefore, you must avoid writing an expository-only essay. You are expected to clearly take a stance. Moreover, your point of view must directly relate to the topic specified in the prompt. Competency 2 assesses your integrated reading and writing skills.
+**1. Content Requirements by Type:**
 
-The topic is the core idea around which your argument is built and is a narrower cut of a broader subject. You must stay within the defined thematic scope to avoid **tangential treatment** (partial coverage) or, worse, developing a different topic altogether.
+* **Notice Writing:**
+    * **Must Include:** What (Event), When (Date & Time), Where (Venue), and Whom to contact.
+    * **Focus:** Clarity and precision. Information must be complete so the reader has no questions left.
 
-Another important element is the use of **sociocultural references** — that is, facts, citations, or lived experiences that enrich your argumentation and support your perspective.
+* **Formal Letters (Editor/Complaint/Job):**
+    * **Must Include:** Clear statement of the problem/purpose in the first paragraph.
+    * **Details:** Causes/Effects of the problem or Qualifications/Experience (for Jobs).
+    * **Action:** What do you want the recipient to do? (e.g., "Publish this in your newspaper" or "Replace the defective goods").
 
-To fully meet the expectations of Competency 2, follow these recommendations:
+* **Article / Debate / Speech:**
+    * **Analysis:** Does the writer analyze the cause and effect of the issue?
+    * **Argumentation:** Are the arguments logical and supported by examples?
+    * **Creativity:** Are the ideas original, or just copying the input cues?
+    * **Relevance:** Does every paragraph stick to the main theme without deviating?
 
-- Read the prompt and supporting texts carefully to fully understand what is being asked;
-- Reflect on the topic to define your focus: how you’ll approach it, what your viewpoint is, and how you will defend it;
-- Do not copy from the prompt texts. Excessive copying is penalized and may result in a lower score or even disqualification;
-- Avoid restricting yourself to the ideas presented in the prompt texts. You may reference them, but your essay should go beyond and draw on external knowledge (sociocultural repertoire);
-- Use relevant information from your own knowledge — from areas such as literature, history, science, etc. — and integrate it meaningfully into your text to support your argument. Loose quotes or facts that are not connected to your thesis weaken your argument;
-- Stay focused on the theme. Avoid diverging from the central topic, which is a common issue. Two types of deviation may occur: **complete off-topic** or **tangential** treatment.
+**2. Word Limit Adherence:**
+* **Short Composition (Notice/Invitation):** ~50 words. Significant deviation (too short or too long) leads to mark deduction.
+* **Long Composition (Letters/Articles):** ~120-150 words. Content should be substantial enough to fill this limit without repetition.
 
-**WHAT IS COMPLETE DEVIATION FROM THE TOPIC?**
+**Scoring Guide (Total 2-4 Marks depending on Question Type):**
 
-This occurs when the essay does not address either the broad subject or the specific topic of the prompt.
+* **Excellent (Full Marks):**
+    * Includes ALL necessary value points (e.g., Date/Time/Venue are all present).
+    * Ideas are highly relevant, original, and convincing.
+    * Perfect adherence to the word limit.
 
-For example, in ENEM 2022, the theme was about challenges in valuing traditional communities/peoples. Essays that received a zero in this competency typically:
+* **Good (70-80% Marks):**
+    * Most value points are present (might miss one minor detail).
+    * Ideas are relevant but may lack depth or creativity.
+    * Minor deviation from word limit.
 
-- Never mentioned traditional communities or any related idea;
-- Mentioned only “communities” or “peoples” (without “traditional”) but not their valuation challenges;
-- Used the terms without addressing the specific issue of “valuation” or “respect.”
+* **Average (40-50% Marks):**
+    * Missing critical information (e.g., wrote a Notice about a trip but forgot the Date).
+    * Repetitive ideas or drifting away from the topic.
+    * Significantly under/over word limit.
 
-**WHAT IS TANGENTIAL TREATMENT?**
-
-This occurs when the essay addresses only the broader subject, but not the specific topic or focus required by the prompt.
-
-In ENEM 2022, an essay was considered tangential if it:
-- Talked about traditional peoples/communities but did not mention the **challenges** of valuing them;
-- Used generic terms like “communities” or “peoples” without specifying “traditional,” even if the valuation challenge was mentioned.
-
-**WHAT IS A DISCURSIVE-ARGUMENTATIVE TEXT?**
-
-It is a text organized around the defense of a point of view on a given subject. It uses argumentation to influence the reader’s opinion and to convince them that the idea being presented is valid.
-
-It combines:
-- **Argumentative elements** (defending a position),
-- **Explanatory elements** (explaining ideas clearly and logically).
-
-The goal is to persuade the reader using coherent reasoning supported by facts, opinions, and references.
-
-**Use the following evaluation table:**
-
-- **200 points:** Develops the topic with consistent argumentation, based on productive sociocultural references, and demonstrates excellent command of the discursive-argumentative essay structure.
-- **160 points:** Develops the topic with consistent argumentation and shows good command of the essay structure (thesis, argument, and conclusion).
-- **120 points:** Develops the topic with predictable argumentation and average command of the essay structure.
-- **80 points:** Relies on copying from prompt texts or shows insufficient command of the discursive-argumentative structure, lacking clear thesis, argument, and conclusion.
-- **40 points:** Touches only on the general subject (tangential treatment), or demonstrates weak understanding of the discursive-argumentative genre with traces of other genres.
-- **0 points:** Complete deviation from the topic and/or failure to follow the discursive-argumentative structure. These essays receive a zero and are disqualified.
+* **Poor (0-20% Marks):**
+    * Irrelevant content (tangential or off-topic).
+    * Copying sentences directly from the question paper.
+    * Very brief / incomplete answer.
 """

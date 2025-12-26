@@ -34,110 +34,110 @@ import BackgroundBlur from "@/components/ui/background-blur";
 export default function Dashboard() {
   const agents = [
     {
-      title: "Essay Evaluator",
+      title: "Writing Skills Evaluator",
       description:
-        "Get detailed feedback on your ENEM essays with AI-powered analysis across all 5 competencies.",
+        "Get detailed feedback on your Board Exam writing tasks (Articles, Letters, Debates) based on CBSE marking schemes.",
       icon: <FileText className="h-8 w-8 text-white" />,
       href: "/essay-evaluator",
       color: "from-violet-600 to-purple-600",
       features: [
-        "Competency-based scoring",
-        "Detailed feedback",
-        "Improvement suggestions",
+        "Format & Content checks",
+        "Grammar accuracy",
+        "Expression scoring",
       ],
       status: "Ready",
     },
     {
-      title: "Simulated Exam",
+      title: "Simulated Exam (NTA)",
       description:
-        "Practice with personalized ENEM-style questions adapted to your learning level and subject preferences.",
+        "Practice with personalized CUET-style MCQs and Board-level questions adapted to your NCERT syllabus.",
       icon: <BookOpen className="h-8 w-8 text-white" />,
       href: "/simulated-exam",
       color: "from-blue-600 to-indigo-600",
-      features: ["Adaptive difficulty", "All ENEM subjects", "Timed practice"],
+      features: ["NCERT-based MCQs", "Domain Subjects", "Time management"],
       status: "Ready",
     },
     {
-      title: "Prompt Builder",
+      title: "Topic Generator",
       description:
-        "Generate authentic ENEM essay topics with supporting materials and contextual information.",
+        "Generate authentic writing prompts for English and Domain subjects with context for deep practice.",
       icon: <PenTool className="h-8 w-8 text-white" />,
       href: "/prompt-builder",
       color: "from-green-600 to-emerald-600",
       features: [
-        "Current affairs topics",
-        "Supporting texts",
-        "Theme contextualization",
+        "Current Affairs topics",
+        "Case-study scenarios",
+        "Board-style prompts",
       ],
       status: "Ready",
     },
     {
-      title: "Interdisciplinary Questions",
+      title: "Conceptual Linker",
       description:
-        "Challenge yourself with complex questions that connect multiple subjects, just like real ENEM.",
+        "Challenge yourself with questions that connect concepts across chapters (e.g., Physics + Math), similar to JEE/CUET.",
       icon: <Target className="h-8 w-8 text-white" />,
       href: "/interdisciplinary-questions",
       color: "from-orange-600 to-red-600",
       features: [
-        "Multi-subject integration",
-        "Real-world applications",
+        "Multi-concept problems",
+        "Real-world application",
         "Critical thinking",
       ],
       status: "Ready",
     },
     {
-      title: "Personal Tutor",
+      title: "Personal Mentor",
       description:
-        "Get personalized study recommendations based on your performance and learning gaps.",
+        "Get personalized study paths for Boards vs. Entrance Exams based on your weak areas.",
       icon: <Brain className="h-8 w-8 text-white" />,
       href: "/personal-tutor",
       color: "from-cyan-600 to-blue-700",
       features: [
-        "Adaptive learning paths",
+        "Revision strategies",
         "Performance analysis",
-        "Smart recommendations",
+        "Backlog management",
       ],
       status: "Ready",
     },
     {
-      title: "Content Generator",
+      title: "Notes & Flashcards",
       description:
-        "Create custom study materials, summaries, and visual content tailored to your needs.",
+        "Create custom study materials, chapter summaries, and mnemonics tailored to your needs.",
       icon: <Sparkles className="h-8 w-8 text-white" />,
       href: "/content-generator",
       color: "from-pink-600 to-purple-700",
       features: [
-        "Video suggestions",
-        "Visual materials",
-        "Personalized explanations",
+        "One-shot summaries",
+        "Formula sheets",
+        "Visual concept maps",
       ],
       status: "Ready",
     },
     {
-      title: "Rephraser",
+      title: "Answer Improver",
       description:
-        "Improve your writing with AI-powered suggestions and detailed explanations of enhancements.",
+        "Improve your long-form answers for Boards with AI suggestions on keywords and structuring.",
       icon: <MessageSquare className="h-8 w-8 text-white" />,
       href: "/rephraser",
       color: "from-teal-600 to-cyan-600",
       features: [
-        "Writing improvements",
-        "Style enhancements",
-        "Grammar corrections",
+        "Keyword optimization",
+        "Formal tone adjustment",
+        "Clarity enhancements",
       ],
       status: "Ready",
     },
     {
       title: "Progress Tracker",
       description:
-        "Monitor your ENEM preparation journey with detailed analytics and performance insights.",
+        "Monitor your CUET & Board preparation journey with detailed analytics and percentile estimates.",
       icon: <BarChart3 className="h-8 w-8 text-white" />,
       href: "/progress-tracker",
       color: "from-indigo-600 to-purple-700",
       features: [
-        "Performance analytics",
-        "Progress visualization",
-        "Goal tracking",
+        "Mock test analytics",
+        "Subject-wise strength",
+        "Consistency tracking",
       ],
       status: "Ready",
     },
@@ -159,13 +159,13 @@ export default function Dashboard() {
           <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6 text-white">
             Your AI-Powered
             <br />
-            <span className="gradient-text">ENEM Dashboard</span>
+            <span className="gradient-text">Exam Dashboard</span>
           </h1>
 
           <p className="text-lg md:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-8">
             Access all 8 specialized AI agents designed to democratize quality
-            ENEM preparation. Each agent works together to provide personalized,
-            comprehensive learning support.
+            CUET & Board preparation. Each agent works together to provide
+            personalized, comprehensive learning support.
           </p>
         </div>
 
@@ -247,27 +247,27 @@ export default function Dashboard() {
         <div className="text-center">
           <div className="glass-card p-8 max-w-4xl mx-auto">
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-              🚀 Ready to Transform Your ENEM Preparation?
+              🚀 Ready to Ace Your Exams?
             </h3>
             <p className="text-white/70 text-lg leading-relaxed mb-6">
               These AI agents work together to provide comprehensive,
               personalized education that adapts to your unique learning needs.
               Start with any agent and experience the future of democratized
-              education.
+              education in India.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/essay-evaluator">
                 <Button className="button-primary px-8 py-4 text-lg flex items-center gap-3">
                   <Star className="w-5 h-5" />
-                  Start with Essay Evaluator
+                  Evaluate Writing Skills
                   <ArrowRight className="w-5 h-5" />
                 </Button>
               </Link>
               <Link href="/personal-tutor">
                 <Button className="button-secondary">
                   <Users className="w-5 h-5 mr-2" />
-                  Get Personal Recommendations
+                  Get Personal Mentor
                 </Button>
               </Link>
             </div>

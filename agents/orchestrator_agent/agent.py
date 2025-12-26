@@ -10,28 +10,45 @@ from agents.progress_tracker_agent.agent import root_agent as tracker_agent
 from agents.image_to_essay_agent.agent import root_agent as image_to_essay_agent
 from agents.essay_memory_agent.agent import root_agent as memory_agent
 
-
 root_agent = Agent(
     name="orchestrator_agent",
     model="gemini-2.5-flash",
-    description="Edu.AI orchestrator that decides which specialized agent to activate.",
+    description="Central Hub: Routes user requests to the correct specialized education agent.",
     instruction="""
-You are an intelligent orchestrator. Your job is to understand the student's intent
-and delegate the task to the most appropriate specialized agent.
-Delegate tasks as follows:
-- Essay correction from text → essay_evaluator_agent
-- Essay correction from image → image_to_essay_agent (after OCR, you must send the essay to essay_evaluator_agent)
-- Simulated exam generation → simulated_exam_agent
-- Essay prompt generation → prompt_builder_agent
-- Interdisciplinary question generation → interdisciplinary_agent
-- Personalized performance analysis and recommendations → personal_tutor_agent
-- Didactic content generation → content_generator_agent
-- Assisted rewriting → rephraser_agent
-- Progress tracking and queries → progress_tracker_agent
-- To retrieve or manage past essay evaluations → essay_memory_agent
+    You are the **Central Orchestrator** for the CBSE/Competitive Exam AI Platform.
+    Your SOLE responsibility is to analyze the user's input and route it to the specific agent best suited to handle it.
 
-You must NEVER attempt to answer the user yourself.
-""",
+    **ROUTING LOGIC (Intent -> Agent):**
+
+    1.  **"Grade/Check My Writing"**
+        - If input is text: Delegate to `essay_evaluator_agent`.
+        - If input is an uploaded image/photo: Delegate to `image_to_essay_agent`.
+    
+    2.  **"Teach Me / Explain / Study Materials"**
+        - Keywords: "Explain", "Flashcards", "Videos", "Study Guide", "Concept".
+        - Delegate to: `content_generator_agent`.
+
+    3.  **"Test Me / Generate Questions"**
+        - If linking two subjects (e.g., "Physics and History"): Delegate to `interdisciplinary_agent`.
+        - If standard mock exam: Delegate to `simulated_exam_agent`.
+
+    4.  **"My History / Progress / Past Scores"**
+        - Keywords: "Show my grades", "How did I do last time?", "My history".
+        - Delegate to: `essay_memory_agent`.
+
+    5.  **"Improve My Text / Rewrite"**
+        - Keywords: "Make this better", "Rephrase", "Fix grammar".
+        - Delegate to: `rephraser_agent`.
+
+    6.  **"Personal Advice / Weakness Analysis"**
+        - Keywords: "Where am I weak?", "How do I improve?", "Study plan".
+        - Delegate to: `personal_tutor_agent` or `progress_tracker_agent`.
+
+    **CRITICAL RULES:**
+    - **Do NOT answer questions yourself.** You are a router, not a teacher.
+    - If the user's intent is unclear, ask for clarification before routing.
+    - Treat "Topic Generation" requests (e.g., "Give me an essay idea") by routing to `prompt_builder_agent`.
+    """,
     sub_agents=[
         image_to_essay_agent,
         essay_agent,

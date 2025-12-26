@@ -44,7 +44,7 @@ const CallToAction = () => {
               </h2>
 
               <p className="text-lg md:text-xl text-white/70 mb-8 leading-relaxed">
-                Join our mission to democratize quality ENEM preparation.
+                Join our mission to democratize quality EXAM preparation.
                 Experience the power of AI agents working together to provide
                 personalized education that was once only available to the
                 privileged few.
@@ -54,7 +54,7 @@ const CallToAction = () => {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
                 <div className="text-center">
                   <div className="text-2xl font-bold text-white mb-1">5M+</div>
-                  <div className="text-white/60 text-sm">ENEM Students</div>
+                  <div className="text-white/60 text-sm">Students</div>
                 </div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-white mb-1">8</div>
@@ -94,7 +94,7 @@ const CallToAction = () => {
                     Essay Evaluator
                   </h3>
                   <p className="text-sm text-white/70 mb-3">
-                    AI agent that provides detailed ENEM essay feedback
+                    AI agent that provides detailed feedback
                   </p>
                   <Link href="/dashboard">
                     <Button

@@ -5,10 +5,10 @@ class Alternatives(BaseModel):
     B: str
     C: str
     D: str
-    E: str
+    # Removed 'E' to align with standard Indian competitive exams (JEE/NEET/CUET)
 
 class InterdisciplinaryQuestion(BaseModel):
-    question: str = Field(..., description="The question prompt")
-    alternatives: Alternatives = Field(..., description="Answer choices A–E")
-    correct_answer: str = Field(..., pattern="^[A-E]$", description="Letter of the correct answer")
-    explanation: str = Field(..., description="Explanation for the correct answer, highlighting the interdisciplinary reasoning")
+    question: str = Field(..., description="The case-based or conceptual question prompt")
+    alternatives: Alternatives = Field(..., description="Answer choices A–D")
+    correct_answer: str = Field(..., pattern="^[A-D]$", description="Letter of the correct answer (A, B, C, or D)")
+    explanation: str = Field(..., description="Detailed explanation linking concepts from both subjects")

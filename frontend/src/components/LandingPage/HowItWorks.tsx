@@ -38,7 +38,7 @@ const HowItWorks = () => {
       number: "03",
       title: "Get Instant Feedback",
       description:
-        "Receive detailed ENEM-aligned feedback, practice materials, and improvement suggestions. All powered by AI that understands Brazilian education standards.",
+        "Receive detailed feedback, practice materials, and improvement suggestions. All powered by AI that understands Indian education standards.",
       icon: <FileText className="w-6 h-6 text-white" />,
       agents: ["Essay Evaluator", "Rephraser", "Prompt Builder"],
       color: "from-green-600 to-emerald-600",
@@ -47,7 +47,7 @@ const HowItWorks = () => {
       number: "04",
       title: "Track Your Progress",
       description:
-        "Monitor your improvement across all ENEM competencies with intelligent analytics. The Progress Tracker Agent provides insights that adapt your learning journey.",
+        "Monitor your improvement across all EXAM competencies with intelligent analytics. The Progress Tracker Agent provides insights that adapt your learning journey.",
       icon: <BarChart3 className="w-6 h-6 text-white" />,
       agents: ["Progress Tracker", "Personal Tutor"],
       color: "from-orange-600 to-red-600",
@@ -68,12 +68,12 @@ const HowItWorks = () => {
           <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-6">
             How Our <span className="gradient-text">AI Agents</span>
             <br />
-            Transform ENEM Learning
+            Transform Learning
           </h2>
           <p className="text-lg md:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
             Experience the power of Google's Agent Development Kit as our
             specialized AI agents work together to democratize quality education
-            for every Brazilian student.
+            for every Indian student.
           </p>
         </div>
 
@@ -131,13 +131,13 @@ const HowItWorks = () => {
         <div className="max-w-5xl mx-auto">
           <div className="bg-gradient-to-r from-purple-600/10 to-pink-600/10 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 text-center">
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-              🌍 Breaking Educational Barriers in Brazil
+              🌍 Breaking Educational Barriers in India
             </h3>
             <p className="text-white/70 text-lg leading-relaxed mb-8 max-w-3xl mx-auto">
-              In a country where quality ENEM preparation can cost thousands of
-              reais, our AI agents provide the same level of personalized
+              In a country where quality EXAM preparation can cost thousands of
+              rupees, our AI agents provide the same level of personalized
               education for free. We're not just building technology - we're
-              democratizing access to higher education for 5+ million Brazilian
+              democratizing access to higher education for 5+ million Indian
               students.
             </p>
 
@@ -160,7 +160,7 @@ const HowItWorks = () => {
               <Link href="/dashboard">
                 <Button className="button-primary px-8 py-4 text-lg flex items-center gap-3">
                   <Target className="w-5 h-5" />
-                  Start Your ENEM Journey
+                  Start Your EXAM Journey
                   <ArrowRight className="w-5 h-5" />
                 </Button>
               </Link>

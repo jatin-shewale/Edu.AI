@@ -30,10 +30,10 @@ const Features = () => {
     {
       title: "📝 Essay Evaluator Agent",
       description:
-        "Advanced AI that evaluates essays using ENEM's 5 competencies: grammar, text comprehension, argumentation, coherence, and solution proposals. Provides detailed feedback and scores 0-1000.",
+        "Advanced AI that evaluates essays using 5 competencies: grammar, text comprehension, argumentation, coherence, and solution proposals. Provides detailed feedback and scores 0-1000.",
       icon: <FileText className="h-6 w-6" />,
       features: [
-        "Automatic ENEM-style essay correction",
+        "Automatic essay correction",
         "Competency-based feedback",
         "Improvement suggestions with examples",
         "Score justification and explanations",
@@ -43,7 +43,7 @@ const Features = () => {
     {
       title: "📚 Prompt Builder Agent",
       description:
-        "Generates ENEM essay topics with contextualization and supporting texts. Creates prompts aligned with current affairs and social themes for authentic practice.",
+        "Generates essay topics with contextualization and supporting texts. Creates prompts aligned with current affairs and social themes for authentic practice.",
       icon: <PenTool className="h-6 w-6" />,
       features: [
         "Current affairs-aligned essay topics",
@@ -147,13 +147,13 @@ const Features = () => {
           <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-6">
             Eight Specialized <span className="gradient-text">AI Agents</span>
             <br />
-            for Complete ENEM Preparation
+            for Complete EXAM Preparation
           </h2>
 
           <p className="text-lg md:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
             Each agent is designed with specific expertise to provide
             comprehensive, personalized education that adapts to every student's
-            unique learning needs and democratizes access to quality ENEM
+            unique learning needs and democratizes access to quality EXAM
             preparation.
           </p>
         </div>
@@ -228,8 +228,8 @@ const Features = () => {
             <p className="text-white/70 text-lg leading-relaxed mb-6">
               Our AI agents work together to provide the same quality of
               education that expensive prep courses offer, but accessible to
-              every Brazilian student. No matter your background, location, or
-              economic situation - quality ENEM preparation is now within reach.
+              every student. No matter your background, location, or
+              economic situation - quality EXAM preparation is now within reach.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
